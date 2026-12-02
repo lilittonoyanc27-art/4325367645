@@ -1,0 +1,6 @@
+{
+  "name": "Lengua Castellana 1.º ESO — Իսպաներենի քննության նախապատրաստություն",
+  "description": "Preparación interactiva para el examen de Lengua Castellana (1.º ESO) con traducción al armenio al hacer clic, análisis morfológico, 40 preguntas y 2 simulacros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
